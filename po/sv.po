@@ -23,13 +23,11 @@ msgid "Multimedia"
 msgstr "Multimedia"
 
 #: ../desktop-directories/lxde-audio-video.directory.in.h:2
-#, fuzzy
 #| msgid "Office applications"
 msgid "Audio and video applications"
-msgstr "Kontorsprogram"
+msgstr "Ljud- och videoprogram"
 
 #: ../desktop-directories/lxde-development.directory.in.h:1
-#, fuzzy
 #| msgid "Software Development"
 msgid "Development"
 msgstr "Programutveckling"
@@ -43,10 +41,9 @@ msgid "Education"
 msgstr "Utbildning"
 
 #: ../desktop-directories/lxde-education.directory.in.h:2
-#, fuzzy
 #| msgid "Education"
 msgid "Educational software"
-msgstr "Utbildning"
+msgstr "Utbildningsprogram"
 
 #: ../desktop-directories/lxde-game.directory.in.h:1
 msgid "Games"
@@ -93,10 +90,9 @@ msgid "Applications"
 msgstr "Program"
 
 #: ../desktop-directories/lxde-menu-applications.directory.in.h:2
-#, fuzzy
 #| msgid "Applications"
 msgid "Application Menu"
-msgstr "Program"
+msgstr "Programmeny"
 
 #: ../desktop-directories/lxde-menu-system.directory.in.h:1
 #: ../desktop-directories/lxde-system.directory.in.h:1
@@ -112,10 +108,9 @@ msgid "Internet"
 msgstr "Internet"
 
 #: ../desktop-directories/lxde-network.directory.in.h:2
-#, fuzzy
 #| msgid "Programs for Internet access such as web and email"
 msgid "Programs for Internet access"
-msgstr "Program för Internetåtkomst som till exempel webben och e-post"
+msgstr "Program för internetåtkomst, till exempel webbläsare och e-post"
 
 #: ../desktop-directories/lxde-office.directory.in.h:1
 msgid "Office"
@@ -130,7 +125,6 @@ msgid "Other"
 msgstr "Övriga"
 
 #: ../desktop-directories/lxde-other.directory.in.h:2
-#, fuzzy
 #| msgid "Applications that did not fit in other categories"
 msgid "Applications that don't fit into other categories"
 msgstr "Program som inte passar in i någon annan kategori"
@@ -149,43 +143,39 @@ msgstr "Vetenskap och matematik"
 
 #: ../desktop-directories/lxde-science-math.directory.in.h:2
 msgid "Scientific and mathematical software"
-msgstr ""
+msgstr "Vetenskapliga och matematiska program"
 
 #: ../desktop-directories/lxde-science.directory.in.h:1
-#, fuzzy
 #| msgid "Science & Math"
 msgid "Science"
-msgstr "Vetenskap och matematik"
+msgstr "Vetenskap"
 
 #: ../desktop-directories/lxde-science.directory.in.h:2
 msgid "Scientific software"
-msgstr ""
+msgstr "Vetenskapliga program"
 
 #: ../desktop-directories/lxde-settings.directory.in.h:1
 msgid "Preferences"
 msgstr "Inställningar"
 
 #: ../desktop-directories/lxde-settings.directory.in.h:2
-#, fuzzy
 #| msgid "Personal preferences"
 msgid "Desktop preferences"
-msgstr "Personliga inställningar"
+msgstr "Skrivbordsinställningar"
 
 #: ../desktop-directories/lxde-settings-system.directory.in.h:1
 msgid "Administration"
 msgstr "Administration"
 
 #: ../desktop-directories/lxde-settings-system.directory.in.h:2
-#, fuzzy
 #| msgid "Change system-wide settings (affects all users)"
 msgid "System-wide settings (affecting all users)"
-msgstr "Ändra systembreda inställningar (påverkar alla användare)"
+msgstr "Systemomfattande inställningar (påverkar alla användare)"
 
 #: ../desktop-directories/lxde-system.directory.in.h:2
-#, fuzzy
 #| msgid "System configuration and monitoring"
 msgid "System tools and monitoring"
-msgstr "Systemkonfiguration och systemövervakning"
+msgstr "Systemverktyg och övervakning"
 
 #: ../desktop-directories/lxde-utility-accessibility.directory.in.h:1
 msgid "Universal Access"
@@ -249,11 +239,11 @@ msgstr "Skrivbordstillbehör"
 #~ msgstr "Visa"
 
 #~ msgid ""
-#~ "Cannot find home directory: not set in /etc/passwd and no value for $HOME "
-#~ "in environment"
+#~ "Cannot find home directory: not set in /etc/passwd and no value for $HOME in"
+#~ " environment"
 #~ msgstr ""
-#~ "Kan inte hitta hemkatalogen: inte angiven i /etc/passwd och inget värde "
-#~ "för $HOME i miljön"
+#~ "Kan inte hitta hemkatalogen: inte angiven i /etc/passwd och inget värde för "
+#~ "$HOME i miljön"
 
 #~ msgid "Menu file"
 #~ msgstr "Menyfil"
